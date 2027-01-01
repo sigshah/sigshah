@@ -1,6 +1,6 @@
 # Sweat Partner
 
-<img width="280" src="sweat-partner.png" alt="Fitness in pixel art">
+<img width="280" src="sweat-partner.png" alt="Dumbbells and an orange jump rope">
 
 Sweat Partner helps people find a training partner, hire a trainer or buy a gym membership.
 
@@ -8,7 +8,7 @@ Sweat Partner helps people find a training partner, hire a trainer or buy a gym 
 
 ## What should the first search ask?
 
-A person looking for a training partner wants to know who is available and when. Someone buying a gym membership needs location and price. I’d start with the activity, then ask only for the filters that help with that choice.
+A person looking for a training partner wants to know who is available and when. Someone buying a gym membership needs location and price. I’d ask what they’re looking for first and show only the filters that fit their choice.
 
 ## A test I’d run
 

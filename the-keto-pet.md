@@ -1,6 +1,6 @@
 # The Keto Pet
 
-<img width="280" src="the-keto-pet.png" alt="Pet nutrition in pixel art">
+<img width="280" src="the-keto-pet.png" alt="Purple pet bowl with a bone-shaped treat">
 
 The Keto Pet helps pet owners plan meals and track food intake, weight and activity.
 
@@ -8,7 +8,7 @@ The Keto Pet helps pet owners plan meals and track food intake, weight and activ
 
 ## How do you keep planned meals separate from feeding records?
 
-A plan says what should happen. A record says what did happen. Giving each a distinct label and showing the time of a recorded meal helps a pet owner tell them apart at a glance.
+A feeding schedule can look like a list of meals a pet has already eaten. I’d label each entry as planned or logged and show the feeding time beside every recorded meal.
 
 ## A test I’d run
 

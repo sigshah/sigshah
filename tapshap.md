@@ -1,14 +1,14 @@
 # TapShap
 
-<img width="280" src="tapshap.png" alt="NFC profiles in pixel art">
+<img width="280" src="tapshap.png" alt="TapShap Carbon cards and NFC sticker">
 
-TapShap lets people edit their profile, manage links and preview a digital card before sharing it.
+TapShap lets people create a digital business card, preview their links and share their profile with an NFC tap.
 
 **NFC · Profile editing · Public cards**
 
 ## What will someone see when they tap?
 
-The editing dashboard belongs to the card owner. The published card belongs to its audience. A private preview bridges the two, so the owner can check the order of links and the card background before publishing.
+Before sharing a card, I want to see exactly what will open on the other person’s phone. A private preview lets me check the background and link order while keeping the editing controls out of the public profile.
 
 ## A test I’d run
 

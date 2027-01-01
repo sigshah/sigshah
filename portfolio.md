@@ -1,10 +1,10 @@
 # Portfolio
 
-I’m Syed, a mobile and web developer based in London. I build apps with React Native, React and TypeScript.
+I’m Syed Ishaq Saadat, a React Native developer based in London. I build iOS and Android apps with React Native and web apps with React.
 
 ## [TapShap](tapshap.md)
 
-TapShap lets people edit their profile, manage links and preview a digital card before sharing it.
+TapShap lets people create a digital business card, preview their links and share their profile with an NFC tap.
 
 ## [Sweat Partner](sweat-partner.md)
 
@@ -16,7 +16,7 @@ The Keto Pet helps pet owners plan meals and track food intake, weight and activ
 
 ## How I build
 
-I like starting with a small interaction. What changes on screen after a tap? Can someone using a screen reader tell that it worked?
+I like starting with one interaction. If I tap a bookmark, what changes on screen? What does a screen reader announce? I use those questions to decide what to build and test.
 
 **Mobile** · React Native · TypeScript · Redux Toolkit  
 **Web and services** · React · Next.js · Firebase · Node.js  
