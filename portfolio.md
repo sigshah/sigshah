@@ -1,25 +1,27 @@
-# Portfolio
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/header.png"><img width="100%" alt="Syed Ishaq Saadat · React Native developer for iOS and Android · React web apps" src="Banner.gif"></picture>
 
-I’m Syed Ishaq Saadat, a React Native developer based in London. I build iOS and Android apps with React Native and web apps with React.
+# Syed Ishaq Saadat
 
-## [TapShap](tapshap.md)
+I’m a React Native developer in London. I build iOS and Android apps with React Native and web apps with React.
 
-TapShap lets people create a digital business card, preview their links and share their profile with an NFC tap.
+[LinkedIn ↗](https://www.linkedin.com/in/syed-ishaq-saadat-32370b16a/) &nbsp;&nbsp; [GitHub ↗](https://github.com/sigshah) &nbsp;&nbsp; [Engineering notes ↗](notes.md)
 
-## [Sweat Partner](sweat-partner.md)
+## Selected work
 
-Sweat Partner helps people find a training partner, hire a trainer or buy a gym membership.
+<a href="tapshap.md"><picture><source media="(max-width: 760px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/tap-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/tap-wide.png"><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/tap-mobile.gif"><img width="100%" alt="TapShap · TapShap Carbon test screens · Pause a phone sticker while its NFC card stays active. View demo and notes." src="tap-wide.gif"></picture></a>
 
-## [The Keto Pet](the-keto-pet.md)
+<a href="sweat-partner.md"><picture><source media="(max-width: 760px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/fit-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/fit-wide.png"><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/fit-mobile.gif"><img width="100%" alt="Sweat Partner · Fitness search concept · Switch from trainers to gyms without losing the city. View demo and notes." src="fit-wide.gif"></picture></a>
 
-The Keto Pet helps pet owners plan meals and track food intake, weight and activity.
+<a href="the-keto-pet.md"><picture><source media="(max-width: 760px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/pet-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/pet-wide.png"><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/pet-mobile.gif"><img width="100%" alt="The Keto Pet · Pet meal tracking concept · Record breakfast at 8:12 while keeping the original 8:00 plan. View demo and notes." src="pet-wide.gif"></picture></a>
 
 ## How I build
 
-I like starting with one interaction. If I tap a bookmark, what changes on screen? What does a screen reader announce? I use those questions to decide what to build and test.
+I like starting with one interaction. When someone taps a bookmark, what changes on screen? What does a screen reader announce? Those questions help me decide what to build and test.
 
-**Mobile** · React Native · TypeScript · Redux Toolkit  
-**Web and services** · React · Next.js · Firebase · Node.js  
-**Testing** · Jest · Detox · React Native Testing Library
+<picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/sigshah/sigshah/main/tools-mobile.png"><img width="100%" alt="React Native, TypeScript, React, Redux, Node.js, Firebase and Jest" src="tools.png"></picture>
 
-[Follow a tap in React Native](follow-a-tap.md) · [Back to my profile](README.md)
+**Mobile** · React Native, TypeScript and Redux Toolkit  
+**Web and services** · React, Next.js, Firebase and Node.js  
+**Testing** · Jest, Detox and React Native Testing Library
+
+[Explore the code examples →](notes.md)

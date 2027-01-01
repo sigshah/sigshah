@@ -27,4 +27,4 @@ export default function Bookmark() {
 }
 ```
 
-[← Back to the profile](README.md)
+[Open the public Gist ↗](https://gist.github.com/sigshah/b47b273b7c8394d135cadaf01acba1bc) · [Engineering notes](notes.md) · [GitHub profile](https://github.com/sigshah)
